@@ -1,0 +1,52 @@
+<nav class="navbar navbar-dark bg-dark">
+    <a href="/" class="navbar-brand">REGISTRO DE PRODUCTOS</a>
+ 
+  </nav>
+
+ <div class="container">  
+    <div class="row mt-25">          
+   <table class="table table-borbered table-hover">
+     <thead>
+        <tr>
+            <th>NO</th>
+            <th>NO EMPRESA</th>
+            <th>NO SUCURSAL</th>
+            <th>NO TIPO DE PRODUCTO</th>
+            <th>DESCRIPCION</th>          
+            <th>PRESENTACION</th>
+            <th>MARCA</th>
+            <th>VALOR</th>
+            <th>PRECIO DE VENTA</th>
+            <th>EXISTENCIA</th>
+            <th>FECHA DE INGRESO</th>
+            <th>FECHA ACTUALIZADA</th>
+            <th>ESTADO</th>
+  
+        </tr>
+        </thead>
+
+        <tbody >
+  
+                <tr *ngFor="let User of TUser">
+                    <td >{{User.num_prod}}</td>
+                    <td >{{User.idempresa}}</td>
+                    <td >{{User.idsuc}}</td>
+                    <td >{{User.idtpprod}}</td>
+                    <td >{{User.descripcion}}</td>
+                    <td >{{User.presentacion}}</td>
+                    <td >{{User.marca}}</td>
+                    <td >{{User.valor}}</td>
+                    <td >{{User.precioventa}}</td>
+                    <td >{{User.existencia}}</td>
+                    <td >{{User.fecha_ingreso}}</td>
+                    <td >{{User.fecha_actualiza}}</td>
+                    <td >{{User.estado}}</td>
+                    <td>  <button  class="btn btn-danger">Eliminar</button> </td>
+                    <td>
+                        <button  class="btn btn-success">Actualizar</button></td>
+                  </tr>
+  
+     </tbody>
+   </table>
+</div>
+</div>
